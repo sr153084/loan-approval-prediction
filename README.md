@@ -94,10 +94,12 @@ The model correctly classified 840 out of 854 test samples.
 - Git & GitHub
 
 ## How to Run
+
 1. Clone this repository.
-2. Open the Jupyter Notebook in Google Colab or Jupyter Notebook.
-3. Upload the dataset.
-4. Run the notebook cells in order.
+2. Open the Jupyter Notebook using Google Colab.
+3. Upload the dataset file `loan_approval_dataset.csv` to the root of your Google Drive.
+4. Mount Google Drive when prompted.
+5. Run the notebook cells in order.
 
 ## Conclusion
 The project demonstrates a complete Machine Learning classification workflow, from data exploration and preprocessing to model training, evaluation, and comparison.
